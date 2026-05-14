@@ -8,6 +8,21 @@ const socialLinks = [
   { label: "GitHub", icon: Github, href: "https://github.com/shantopaul/Product-Landing-Page" },
 ];
 
+const footerHrefByLabel = {
+  Features: "#features",
+  Pricing: "#pricing",
+  Integrations: "#features",
+  Updates: "#top",
+  About: "#top",
+  Careers: "#footer",
+  Blog: "#footer",
+  Contact: "#signup",
+  "Help Center": "#faq",
+  Documentation: "#faq",
+  API: "#footer",
+  Community: "#testimonials",
+};
+
 function Footer() {
   return (
     <footer id="footer" className="bg-slate-950 py-12 text-white">
@@ -52,7 +67,7 @@ function Footer() {
                   {group.links.map((link) => (
                     <li key={link}>
                       <a
-                        href="#top"
+                        href={footerHrefByLabel[link] ?? "#top"}
                         className="text-sm font-semibold text-slate-400 transition hover:text-white"
                       >
                         {link}
