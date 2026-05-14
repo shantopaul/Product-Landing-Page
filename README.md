@@ -134,6 +134,7 @@ Suggested screenshots:
 - `npm run lint`
 - `npm run build`
 - GitHub Actions CI validates lint and build on pushed branches and pull requests
+- New project commits are signed with the configured GitHub SSH signing key
 - Desktop responsive review
 - Tablet responsive review
 - Mobile responsive review
