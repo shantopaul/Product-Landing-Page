@@ -1,5 +1,7 @@
 # FlowPilot SaaS Landing Page
 
+[![CI](https://github.com/shantopaul/Product-Landing-Page/actions/workflows/ci.yml/badge.svg)](https://github.com/shantopaul/Product-Landing-Page/actions/workflows/ci.yml)
+
 FlowPilot is a modern SaaS product landing page for a fictional productivity and team collaboration platform. It was built from a freelance-style client brief and is designed to be portfolio-ready, responsive, accessible, and easy to customize for another SaaS brand.
 
 ## Live Demo
@@ -131,6 +133,7 @@ Suggested screenshots:
 
 - `npm run lint`
 - `npm run build`
+- GitHub Actions CI validates lint and build on pushed branches and pull requests
 - Desktop responsive review
 - Tablet responsive review
 - Mobile responsive review
