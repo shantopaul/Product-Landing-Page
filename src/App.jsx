@@ -1,4 +1,8 @@
+import ComparisonTable from "./components/ComparisonTable.jsx";
+import CounterSection from "./components/CounterSection.jsx";
+import Features from "./components/Features.jsx";
 import Hero from "./components/Hero.jsx";
+import HowItWorks from "./components/HowItWorks.jsx";
 import Navbar from "./components/Navbar.jsx";
 
 function App() {
@@ -7,6 +11,10 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <Features />
+        <CounterSection />
+        <HowItWorks />
+        <ComparisonTable />
       </main>
     </div>
   );
