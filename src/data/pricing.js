@@ -1,0 +1,43 @@
+export const pricingPlans = [
+  {
+    name: "Starter",
+    price: "$9",
+    period: "/month",
+    description: "Best for freelancers and individuals.",
+    features: ["1 workspace", "5 projects", "Basic analytics", "Email support", "2GB storage"],
+    buttonText: "Choose Starter",
+    popular: false,
+  },
+  {
+    name: "Pro",
+    price: "$29",
+    period: "/month",
+    description: "Best for small teams and growing businesses.",
+    features: [
+      "Unlimited projects",
+      "Workflow automation",
+      "Advanced analytics",
+      "Team collaboration",
+      "50GB storage",
+      "Priority support",
+    ],
+    buttonText: "Start Pro Trial",
+    popular: true,
+  },
+  {
+    name: "Enterprise",
+    price: "Custom",
+    period: "",
+    description: "Best for agencies and large companies.",
+    features: [
+      "Unlimited workspaces",
+      "Custom integrations",
+      "Advanced security",
+      "Dedicated account manager",
+      "Unlimited storage",
+      "24/7 premium support",
+    ],
+    buttonText: "Contact Sales",
+    popular: false,
+  },
+];
